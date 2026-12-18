@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greatest Unisex Fashion Empire</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">
+        GREATEST <span>FASHION EMPIRE</span>
+    </div>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#services">Services</a>
+        <a href="#apprenticeship">Apprenticeship</a>
+        <a href="#tailoring">Our Tailoring</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-btn" onclick="toggleCart()">
+        <i class="fas fa-shopping-bag"></i>
+        Bag (<span id="cart-count">0</span>)
+    </button>
+
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">
+        <i class="fas fa-bars"></i>
+    </button>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">WELCOME TO GREATEST UNISEX FASHION EMPIRE</p>
+
+        <h1>
+            Fashion That
+            <span>Defines You.</span>
+        </h1>
+
+        <p>
+            Discover beautiful fashion materials, stylish outfits
+            and professional sewing services.
+            Your style, our passion.
+        </p>
+
+        <a href="#shop" class="main-btn">EXPLORE OUR SHOP</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Fashion collection">
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about section" id="about">
+    <div>
+        <p class="subtitle">ABOUT OUR BRAND</p>
+        <h2>Style, Quality & <span>Elegance</span></h2>
+
+        <p>
+            Greatest Unisex Fashion Empire is your fashion destination
+            for quality materials, beautiful clothing and professional
+            sewing services.
+
+            We are passionate about helping everyone express themselves
+            through fashion.
+        </p>
+    </div>
+</section>
+
+<!-- SHOP SECTION -->
+<section class="shop section" id="shop">
+    <p class="subtitle">OUR COLLECTION</p>
+    <h2>Shop Our <span>Products</span></h2>
+
+    <div class="products" id="product-list"></div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services section" id="services">
+    <p class="subtitle">WHAT WE OFFER</p>
+    <h2>Our Fashion <span>Services</span></h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <i class="fas fa-scroll"></i>
+            <h3>Fashion Materials</h3>
+            <p>
+                Quality fabrics and materials for all your
+                fashion and creative needs.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-shirt"></i>
+            <h3>Ready-to-Wear Clothing</h3>
+            <p>
+                Beautiful and stylish clothing for men and women.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-scissors"></i>
+            <h3>Sewing Services</h3>
+            <p>
+                Professional tailoring and custom-made outfits
+                designed to suit your style.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- APPRENTICESHIP SECTION -->
+<section class="apprenticeship section" id="apprenticeship">
+    <p class="subtitle">LEARN THE FASHION BUSINESS</p>
+    <h2>Apply For <span>Apprenticeship</span></h2>
+
+    <p>
+        Do you want to learn fashion designing and tailoring?
+        Complete the application form below.
+    </p>
+
+    <form id="apprentice-form">
+        <input type="text" id="app-name" placeholder="Full Name" required>
+
+        <input type="tel" id="app-phone" placeholder="Phone Number" required>
+
+        <input type="email" id="app-email" placeholder="Email Address" required>
+
+        <select id="app-course" required>
+            <option value="">Select Area of Interest</option>
+            <option>Fashion Designing</option>
+            <option>Tailoring</option>
+            <option>Pattern Drafting</option>
+            <option>Fashion Business</option>
+        </select>
+
+        <textarea id="app-message" placeholder="Tell us about yourself"></textarea>
+
+        <button type="submit" class="main-btn">
+            SUBMIT APPLICATION
+        </button>
+    </form>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact section" id="contact">
+    <p class="subtitle">GET IN TOUCH</p>
+    <h2>Let's Talk <span>Fashion</span></h2>
+
+    <p>We are always happy to hear from you.</p>
+
+    <div class="contact-links">
+
+        <a href="https://wa.me/2349135986130" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            WhatsApp Us
+        </a>
+
+        <a href="mailto:Greatestunisexfashionempire@gmail.com">
+            <i class="fas fa-envelope"></i>
+            Send Email
+        </a>
+
+    </div>
+</section>
+
+<!-- SHOPPING CART -->
+<div class="cart-modal" id="cart-modal">
+    <div class="cart-content">
+        <button class="close-btn" onclick="toggleCart()">×</button>
+
+        <h2>Your Shopping Bag</h2>
+
+        <div id="cart-items"></div>
+
+        <h3>Total: ₦<span id="cart-total">0</span></h3>
+
+        <button class="main-btn" onclick="checkout()">
+            ORDER VIA WHATSAPP
+        </button>
+    </div>
+</div>
+<section class="sewing-section" id="tailoring">
+  <div class="sewing-heading">
+    <span class="section-tag">OUR TAILORING SERVICES</span>
+    <h2>We Don't Just Sell Clothes, We Create Style!</h2>
+    <p>
+      At GREATEST UNISEX FASHION EMPIRE, we bring your fashion ideas
+      to life. We professionally design, cut and sew beautiful outfits
+      for men and women.
+    </p>
+  </div>
+
+  <div class="sewing-grid">
+
+    <div class="sewing-card">
+      <h3>Men's Senator Wear</h3>
+      <p>Beautifully tailored senator outfits for casual and special occasions.</p>
+    </div>
+
+    <div class="sewing-card">
+      <h3>Men's Native Wear</h3>
+      <p>Traditional native outfits designed with excellent finishing.</p>
+    </div>
+
+    <div class="sewing-card">
+      <h3>Agbada</h3>
+      <p>Elegant agbada outfits for weddings, ceremonies and special events.</p>
+    </div>
+
+    <div class="sewing-card">
+      <h3>Men's Two-Piece Outfits</h3>
+      <p>Stylish matching shirts and trousers made to your measurements.</p>
+    </div>
+
+    <div class="sewing-card">
+      <h3>Women's Kaftan</h3>
+      <p>Beautiful and comfortable kaftans for everyday wear and occasions.</p>
+    </div>
+
+    <div class="sewing-card">
+      <h3>Women's Gowns and Dresses</h3>
+      <p>Elegant gowns, casual dresses and occasion dresses.</p>
+    </div>
+
+    <div class="sewing-card">
+      <h3>Corporate Wear</h3>
+      <p>Smart and professional outfits for work and business events.</p>
+    </div>
+
+    <div class="sewing-card">
+      <h3>Traditional and Ankara Styles</h3>
+      <p>Creative Ankara and traditional outfits with beautiful details.</p>
+    </div>
+
+    <div class="sewing-card">
+      <h3>Ready-to-Wear Fashion</h3>
+      <p>Fashionable outfits designed and sewn for different styles.</p>
+    </div>
+
+  </div>
+
+  <div class="sewing-contact">
+    <h3>Have a Style in Mind?</h3>
+    <p>Send us your design or inspiration picture. We can make it for you!</p>
+    <a href="https://wa.me/2349135986130" target="_blank">
+      Contact Us on WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>GREATEST UNISEX FASHION EMPIRE</h3>
+
+    <p>Fashion materials | Clothing | Sewing Services</p>
+
+    <p>© <span id="year"></span> Greatest Unisex Fashion Empire. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
